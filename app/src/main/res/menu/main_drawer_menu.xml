@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:title="Features">
+        <menu>
+            <item
+                android:id="@+id/nav_quick_att"
+                android:icon="@drawable/ic_quick_att"
+                android:title="@string/quick_attendance" />
+            <item
+                android:id="@+id/nav_search_att"
+                android:icon="@drawable/ic_calendar_drawer"
+                android:title="@string/search_attendance" />
+            <item
+                android:id="@+id/nav_backup_restore"
+                android:icon="@drawable/ic_backup"
+                android:title="@string/backup_restore" />
+            <item
+                android:id="@+id/nav_reports"
+                android:icon="@drawable/ic_report"
+                android:title="@string/reports_title" />
+        </menu>
+    </item>
+    <item android:title="More">
+        <menu>
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@drawable/ic_settings"
+                android:title="@string/settings_title" />
+            <item
+                android:id="@+id/nav_about"
+                android:icon="@drawable/ic_info"
+                android:title="About App" />
+        </menu>
+    </item>
+</menu>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="header_bg_color">#252827</color>
+    <color name="screen_bg">#FFFFFF</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#777777</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="blue">#0000FF</color>
+    <color name="link_blue">#1976D2</color>
+    <color name="blue_gray">#BDC3CB</color>
+    <color name="divider_color">#252827</color>
+    <color name="selected_row_bg">#E4EEFB</color>
+
+    <!-- Exact attendance status palette matching live Self Attendance UI -->
+    <color name="present">#49A64C</color>
+    <color name="present_accent">#00AF33</color>
+    <color name="absent">#CC2E2E</color>
+    <color name="absent_accent">#E4021B</color>
+    <color name="half_day">#F48336</color>
+    <color name="overtime">#2E8B57</color>
+    <color name="ot_label_yellow">#E6E600</color>
+    <color name="holiday">#68BBE3</color>
+    <color name="week_off">#B0BEC5</color>
+    <color name="leave_bg">#9575CD</color>
+    <color name="note_yellow">#CCCC00</color>
+
+    <!-- Shift colors -->
+    <color name="shift_morning">#80CEEB</color>
+    <color name="shift_afternoon">#964B00</color>
+    <color name="shift_night">#145DA0</color>
+    <color name="shift_general">#D4F1F4</color>
+
+    <!-- Widget dark theme -->
+    <color name="widget_bg">#252827</color>
+    <color name="widget_divider">#3A3E3C</color>
+    <color name="widget_text_primary">#E8E9ED</color>
+    <color name="widget_text_secondary">#9DA0A8</color>
+    <color name="widget_chip_neutral">#5A5E66</color>
+
+    <color name="ic_launcher_background">#252827</color>
+</resources>

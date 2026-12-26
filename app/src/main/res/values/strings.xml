@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Self Attendance Pro</string>
+    <string name="search_hint">Type here to search</string>
+    <string name="add_subject">Add Subject or Work</string>
+    <string name="present">Present</string>
+    <string name="absent">Absent</string>
+    <string name="half_day">Half Day</string>
+    <string name="overtime">OverTime</string>
+    <string name="holiday">Holiday</string>
+    <string name="week_off">Weekly Off</string>
+    <string name="note">Note</string>
+    <string name="clear">Clear</string>
+    <string name="rename">Rename</string>
+    <string name="reset">Reset</string>
+    <string name="delete">Delete</string>
+    <string name="calculate_salary">Calculate Salary</string>
+    <string name="search_attendance">Search Attendance</string>
+    <string name="quick_attendance">Quick Attendance</string>
+    <string name="backup_restore">Backup / Restore</string>
+    <string name="reports_title">Reports (PDF / EXCEL)</string>
+    <string name="settings_title">Settings</string>
+    <string name="sun">SUN</string>
+    <string name="mon">MON</string>
+    <string name="tue">TUE</string>
+    <string name="wed">WED</string>
+    <string name="thu">THU</string>
+    <string name="fri">FRI</string>
+    <string name="sat">SAT</string>
+    <string name="empty_subjects_hint">Click on + symbol to add subject or work</string>
+    <string name="nav_open">Open navigation drawer</string>
+    <string name="nav_close">Close navigation drawer</string>
+</resources>

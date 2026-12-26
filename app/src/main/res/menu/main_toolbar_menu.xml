@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_add_subject"
+        android:icon="@drawable/ic_add"
+        android:title="@string/add_subject"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_present_all"
+        android:title="Set all Present Today"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_absent_all"
+        android:title="Set all Absent Today"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_sort"
+        android:title="Sort"
+        app:showAsAction="never">
+        <menu>
+            <item
+                android:id="@+id/action_sort_name"
+                android:title="By name" />
+            <item
+                android:id="@+id/action_sort_time"
+                android:title="By time" />
+        </menu>
+    </item>
+</menu>

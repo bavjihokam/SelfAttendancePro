@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_search_att"
+        android:title="@string/search_attendance"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_calc_salary"
+        android:title="@string/calculate_salary"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_export_subject"
+        android:title="Export Report (PDF/Excel)"
+        app:showAsAction="never" />
+</menu>

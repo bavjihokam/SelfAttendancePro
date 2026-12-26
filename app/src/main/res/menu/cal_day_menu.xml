@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/pop_present" android:title="@string/present" />
+    <item android:id="@+id/pop_absent" android:title="@string/absent" />
+    <item android:id="@+id/pop_half_day" android:title="@string/half_day" />
+    <item android:id="@+id/pop_ot" android:title="@string/overtime" />
+    <item android:id="@+id/pop_shift" android:title="Shift">
+        <menu>
+            <item android:id="@+id/pop_shift_m" android:title="Morning" />
+            <item android:id="@+id/pop_shift_a" android:title="Afternoon" />
+            <item android:id="@+id/pop_shift_n" android:title="Night" />
+            <item android:id="@+id/pop_shift_g" android:title="General" />
+            <item android:id="@+id/pop_shift_clear" android:title="Clear Shift" />
+        </menu>
+    </item>
+    <item android:id="@+id/pop_more" android:title="More Options">
+        <menu>
+            <item android:id="@+id/pop_holiday" android:title="@string/holiday" />
+            <item android:id="@+id/pop_week_off" android:title="@string/week_off" />
+            <item android:id="@+id/pop_leave" android:title="Leave">
+                <menu>
+                    <item android:id="@+id/pop_pl" android:title="Privileged leave" />
+                    <item android:id="@+id/pop_cl" android:title="Casual leave" />
+                    <item android:id="@+id/pop_sl" android:title="Sick leave" />
+                    <item android:id="@+id/pop_ol" android:title="Other leave" />
+                </menu>
+            </item>
+            <item android:id="@+id/pop_note" android:title="@string/note" />
+            <item android:id="@+id/pop_day_details" android:title="View Day Details" />
+        </menu>
+    </item>
+    <item android:id="@+id/pop_clear" android:title="@string/clear" />
+</menu>

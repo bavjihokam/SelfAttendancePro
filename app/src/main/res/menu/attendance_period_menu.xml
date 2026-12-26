@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/period_this_month" android:title="This month" />
+    <item android:id="@+id/period_all_months" android:title="All months" />
+    <item android:id="@+id/period_custom" android:title="Custom attendance" />
+</menu>
